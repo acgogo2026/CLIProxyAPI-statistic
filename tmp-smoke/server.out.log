@@ -1,0 +1,18 @@
+CLIProxyAPI Version: dev, Commit: none, BuiltAt: unknown
+[2026-05-17 12:11:18] [--------] [info ] [main.go:606] CLIProxyAPI Version: dev, Commit: none, BuiltAt: unknown
+[2026-05-17 12:11:18] [--------] [info ] [antigravity_version.go:54] periodic antigravity version refresh started (interval=3h0m0s)
+[2026-05-17 12:11:18] [--------] [info ] [server.go:606] management routes registered after secret key configuration
+API server started successfully on: 127.0.0.1:18317
+server clients and configuration updated: 0 clients (0 auth entries + 0 Gemini API keys + 0 Claude API keys + 0 Codex keys + 0 Vertex-compat + 0 OpenAI-compat)
+[2026-05-17 12:11:18] [--------] [info ] [clients.go:138] full client load complete - 0 clients (0 auth files + 0 Gemini API keys + 0 Vertex API keys + 0 Claude API keys + 0 Codex keys + 0 OpenAI-compat)
+[2026-05-17 12:11:18] [--------] [info ] [service.go:928] file watcher started for config and auth directory changes
+[2026-05-17 12:11:18] [--------] [info ] [service.go:935] core auth auto-refresh started (interval=15m0s)
+[2026-05-17 12:11:19] [--------] [info ] [model_updater.go:133] startup model refresh completed from https://raw.githubusercontent.com/router-for-me/models/refs/heads/main/models.json, no changes detected
+[2026-05-17 12:11:19] [--------] [info ] [model_updater.go:91] periodic model refresh started (interval=3h0m0s)
+[2026-05-17 12:11:19] [--------] [info ] [antigravity_version.go:79] fetched latest antigravity version
+[2026-05-17 12:11:23] [--------] [info ] [gin_logger.go:101] 200 |            0s |       127.0.0.1 | GET     "/healthz"
+[2026-05-17 12:11:23] [--------] [info ] [gin_logger.go:101] 200 |            0s |       127.0.0.1 | GET     "/usage-service/info"
+[2026-05-17 12:11:24] [--------] [info ] [gin_logger.go:101] 200 |         737ms |       127.0.0.1 | GET     "/management.html"
+[2026-05-17 12:11:25] [--------] [info ] [gin_logger.go:101] 200 |            0s |       127.0.0.1 | GET     "/usage-service/config"
+[2026-05-17 12:11:25] [--------] [info ] [gin_logger.go:101] 200 |            0s |       127.0.0.1 | GET     "/v0/management/usage"
+[2026-05-17 12:11:34] [--------] [warn ] [updater.go:265] failed to download management asset error=execute download request: Get "https://github.com/seakee/CPA-Manager/releases/download/v1.2.2/management.html": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
